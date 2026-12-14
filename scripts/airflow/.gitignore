@@ -1,0 +1,7 @@
+# Airflow secrets
+scripts/airflow/.env
+.env
+
+# Airflow runtime data
+airflow/logs/
+airflow/airflow.db
